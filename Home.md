@@ -1,4 +1,4 @@
-## # Road Map for tests:
+## Road Map for tests:
 * Checking investigations generated match what the editor says.
 * Figuring out the missing values Y0 Y3 X0 and if the question mark values are in fact what I'm labelling them as (Size, Defence, Bonus Boxes).
 * Figuring out the numerical formula for zenny rewards (individual monster or threat based, easy to check with the zenny bonus fixed).
