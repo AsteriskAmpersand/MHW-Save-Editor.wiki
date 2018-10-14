@@ -1,7 +1,7 @@
 # General Save Structure  
 ## General Remarks  
-The save is blowfish encrypted, the key is "xieZjoe#P2134-3zmaghgpqoe0z8$3azeq".
-The save stores its own checksum. The Checksum is SHA1 from position 64 to the end.
+The save is blowfish encrypted, the key is "xieZjoe#P2134-3zmaghgpqoe0z8$3azeq".  
+The save stores its own checksum. The Checksum is SHA1 from position 64 to the end.  
 The save stores the steam id of the player's account. To load someone else's save you need to edit the steam ID to yours.
 ## Structure
 <table width:"1500">
