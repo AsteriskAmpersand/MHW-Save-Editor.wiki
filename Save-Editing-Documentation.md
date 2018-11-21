@@ -44,6 +44,7 @@ struct section {
 };
 ```
 Sections follow a generic structure but have widely varying section contents. Controls and Unknown are yet unmapped.
+####Options
 ```
 struct Options
 {
@@ -70,6 +71,7 @@ struct Options
 	byte[0x1C8] unknown;
 };
 ```
+####Save Contents
 ```
 struct saveSlots
 {
