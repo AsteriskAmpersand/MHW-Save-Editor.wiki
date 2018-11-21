@@ -8,7 +8,7 @@ The save stores the steam id of the player's account. To load someone else's sav
 struct SaveFile
 {
     Header header;
-    Data[0x04] data;
+    Data data;
     byte[0x08] padding;
 };
 ```
