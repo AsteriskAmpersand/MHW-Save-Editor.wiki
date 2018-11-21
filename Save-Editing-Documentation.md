@@ -81,8 +81,7 @@ struct saveSlots
 };
 ```
 ```
-struct saveSlot
-    struct saveSlot {
+struct saveSlot {
         UChar[0x40] hunterName;
         UInt32 hunterRank;
         UInt32 zeni;
@@ -109,5 +108,5 @@ struct saveSlot
         byte[0x1D5] unknown;
         bool SlotActive;
         byte[0x2887] unknown;
-}[0x03];
+};
 ```
