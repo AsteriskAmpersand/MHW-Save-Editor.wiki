@@ -27,6 +27,7 @@ struct  Header {
 struct  data {
     UInt64[0x04] sectionIndex;
     Controls sectionControls;
+    Options sectionOptionss;
     Unknown sectionUnknown;
     SaveSlots sectionSaves;
     Byte[0x08] padding;
@@ -40,8 +41,9 @@ struct section {
     UInt32 unknown;
     UInt64 sectionSize;
     SectionContents sectionData;
-        }
+};
 ```
+Sections follow a generic structure but have widely varying section contents. Controls and Unknown are yet unmapped.
 ```
 struct Options
 {
@@ -71,9 +73,9 @@ struct Options
 ```
 struct saveSlots
 {
-    ULONG   unknown;
+    UInt32 unknown;
     saveSlot[0x03] Saves
-    blob    empty[0x31DCCC];
+    byte[0x31DCCC] empty;
 };
 ```
 ```
