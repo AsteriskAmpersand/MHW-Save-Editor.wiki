@@ -22,7 +22,7 @@ struct saveSlot {
         byte[0x0FB9] unknown;
         equipLoadout[0x70] loadouts;
         Byte[0x6521] unknown;
-        DLCTYPE[256] DLCClaimed;
+        USHORT[256] DLCClaimed;//DLCType
         byte[0x1D5] unknown;
         bool SlotActive;
         byte[0x2887] unknown;
