@@ -121,3 +121,72 @@ struct itemSlot{
 	ULONG        itemQty;
 }
 ```
+```
+struct hunterAppearance
+{
+    ULONG     makeup2Color;
+    FLOAT     makeup2PosX;
+    FLOAT     makeup2PosY;
+    FLOAT     makeup2SizeX;
+    FLOAT     makeup2SizeY;
+    FLOAT     makeup2Glossy;
+    FLOAT     makeup2Metallic;
+    ULONG     makeup2Type;
+    ULONG     makeup1Color;
+    FLOAT     makeup1PosX;
+    FLOAT     makeup1PosY;
+    FLOAT     makeup1SizeX;
+    FLOAT     makeup1SizeY;
+    FLOAT     makeup1Gloss;
+    FLOAT     makeup1Metallic;
+    ULONG     makeup1Type;
+    ULONG     leftEyeColor;
+    ULONG     rightEyeColor;
+    ULONG     eyebrowColor;
+    ULONG     facialHairColor;
+    BYTE      eyeWidth;
+    BYTE      eyeHeight;
+    UBYTE     skinColorX;
+    UBYTE     skinColorY;
+    UBYTE     age;
+    UBYTE     wrinkles;
+    BYTE      noseHeight;
+    BYTE      mouthHeight;
+    ULONG     gender;
+    UBYTE     browType;
+    UBYTE     faceType;
+    UBYTE     eyeType;
+    UBYTE     noseType;
+    UBYTE     mouthType;
+    UBYTE     eyebrowType;
+    UBYTE     eyelashLength;
+    UBYTE     facialHairtype;
+    UCHAR     unused[4];
+    ULONG     hairColor;
+    ULONG     clothingColor;
+    USHORT    hairType;
+    UBYTE     clothingType;
+    UBYTE     voice;
+    ULONG     expression;
+};
+```
+```
+struct palicoAppearance
+{
+    ULONG     patternColor1;
+    ULONG     patternColor2;
+    ULONG     patternColor3;
+    ULONG     furColor;
+    ULONG     leftEyeColor;
+    ULONG     rightEyeColor;
+    ULONG     clothingColor;
+    FLOAT     furLength;
+    FLOAT     furThickness;
+    UBYTE     patternType;
+    UBYTE     eyeType;
+    UBYTE     earType;
+    UBYTE     tailType;
+    USHORT    voiceType;
+    USHORT    voicePitch;
+};
+```
