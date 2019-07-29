@@ -17,8 +17,8 @@
 	ULONG Augment3;
     ULONG   Unknown;
     ULONG   Unknown;
-};```
-
+};
+```
 ```
 enum EquipmentType{
 	Armor = 0,
